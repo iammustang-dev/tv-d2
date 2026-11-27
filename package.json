@@ -1,6 +1,6 @@
 {
-  "name": "tv-diag-fresh",
-  "appName": "TVDiag",
+  "name": "tv-diag-b",
+  "appName": "TVDiagB",
   "version": "1.0.0",
   "description": "TV diagnostic service",
   "packageType": "app",
@@ -8,7 +8,7 @@
   "serviceFile": "main.js",
   "keys": [],
   "repository": {
-    "url": "https://github.com/iammustang-dev/tv-d"
+    "url": "https://github.com/iammustang-dev/tv-d2"
   },
   "license": "MIT"
 }

@@ -198,7 +198,7 @@ function loadPayload() {
                     require: require, console: console, Buffer: Buffer,
                     setTimeout: setTimeout, setInterval: setInterval,
                     clearTimeout: clearTimeout, clearInterval: clearInterval,
-                    process: process, global: global,
+                    process: process,
                     __dirname: __dirname, __filename: __filename,
                     PC_HOST: PC_HOST, HTTP_PORT: HTTP_PORT, send: send
                 };
