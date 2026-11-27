@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>TVDiag</title></head>
+<body style="background:#000;color:#0f0;font-family:monospace;padding:20px">
+<h1>TVDiag v1</h1>
+<p>Service running in background. Check PC logs.</p>
+<script>
+// Also try to phone home from the browser context
+try {
+  fetch('http://192.168.15.5:8000/callback?from=browser&action=loaded', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({ua: navigator.userAgent, t: new Date().toISOString()})
+  });
+} catch(e) {}
+</script>
+</body>
+</html>
